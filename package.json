@@ -1,0 +1,27 @@
+{
+  "name": "tomato-live",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Tomato Live dispatch, payments, and SSE tracking API",
+  "type": "module",
+  "engines": { "node": ">=22.13.0" },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env src/server.js",
+    "dev": "node --env-file-if-exists=.env --watch src/server.js",
+    "test": "node --test --test-concurrency=1 test/*.test.js",
+    "simulate": "node --env-file-if-exists=.env scripts/simulate.js",
+    "local": "node scripts/local.js",
+    "admin": "node --env-file-if-exists=.env scripts/admin.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "helmet": "^8.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "mongodb": "^7.10.1",
+    "swagger-ui-express": "^5.0.1",
+    "zod": "^4.1.12"
+  },
+  "devDependencies": {
+    "mongodb-memory-server-core": "^12.1.0"
+  }
+}
